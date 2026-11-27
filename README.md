@@ -4,8 +4,10 @@ Fill PDF AcroForm fields with validation against field definitions, write an inc
 
 ## Installation
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```bash
-pip install trysac-pdf-form-filler
+pip install "git+https://github.com/Trysac/u903-pdf-form-filler"
 ```
 
 ## Usage
